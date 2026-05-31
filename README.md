@@ -26,7 +26,7 @@ mini-ecommerce/
 | Tim | 1 tim besar | Tim kecil per service |
 
 Pada proyek ini, **User**, **Product**, dan **Order** berjalan di proses dan port berbeda.
-Order Service memanggil User & Product Service lewat HTTP — bukan function call langsung — sehingga
+Order Service memanggil User & Product Service lewat HTTP, bukan function call langsung sehingga
 masing-masing bisa di-deploy, di-scale, dan dikembangkan secara independen.
 
 
